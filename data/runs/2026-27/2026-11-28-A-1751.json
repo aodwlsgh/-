@@ -133,5 +133,18 @@
  "publishedAt": {
   "utc": "2026-11-28T22:52:16.682Z",
   "kst": "2026-11-29T07:52:16+09:00"
- }
+ },
+ "git": [
+  {
+   "ok": true,
+   "committed": true,
+   "pushed": true,
+   "attempts": 1,
+   "commit": "b7df43351fe493876fbe31c9e5aa82798fd0abf1",
+   "at": {
+    "utc": "2026-11-28T22:53:14.644Z",
+    "kst": "2026-11-29T07:53:14+09:00"
+   }
+  }
+ ]
 }
