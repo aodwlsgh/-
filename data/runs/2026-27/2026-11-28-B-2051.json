@@ -1,0 +1,80 @@
+{
+ "runId": "2026-11-28-B-2051",
+ "run": "B",
+ "date": "2026-11-28",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-11-29T01:51:27.240Z",
+  "kst": "2026-11-29T10:51:27+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": true,
+   "ms": 685,
+   "detail": "ok   summary 401909326 / ok   injuries (111 players)"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1198,
+   "detail": "5 games, report Injury-Report_2026-11-28_08_45PM.pdf"
+  }
+ ],
+ "alerts": [],
+ "skipped": [
+  {
+   "id": "401910046",
+   "game": "ORL@WSH",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  }
+ ],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-11-28-B-2051.json.gz",
+  "bytes": 57711,
+  "players": 111
+ },
+ "pdfOutNoRecord": [],
+ "simSeconds": 0,
+ "note": "대상 없음 — 21:00 ET 이후 시작 경기가 없음",
+ "games": [
+  {
+   "gameId": "401910047",
+   "game": "BKN@CHA",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910048",
+   "game": "IND@CHI",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910049",
+   "game": "OKC@MIL",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910050",
+   "game": "PHI@HOU",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-11-29T01:52:09.487Z",
+  "kst": "2026-11-29T10:52:09+09:00"
+ }
+}
