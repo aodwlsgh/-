@@ -1,0 +1,186 @@
+{
+ "runId": "2026-11-30-A-1751",
+ "run": "A",
+ "date": "2026-11-30",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-11-30T22:51:03.368Z",
+  "kst": "2026-12-01T07:51:03+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 492,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[28].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "collect schedule",
+   "ok": true,
+   "ms": 22722,
+   "detail": "2026-27 {\"games\":296,\"gameDates\":39,\"gamesPerTeam\":{\"18\":2,\"19\":11,\"20\":10,\"21\":7},\"skipped\":{},\"otherSlugs\":{\"preseason\":14}}"
+  },
+  {
+   "name": "normalize play types",
+   "ok": true,
+   "ms": 5770,
+   "detail": "2026-27 normalize: checked 12 games, aliased 0 play(s) (0 game(s) new in the log), still unknown 1 [401910013]"
+  },
+  {
+   "name": "collect games",
+   "ok": false,
+   "ms": 289,
+   "error": "jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1322,
+   "detail": "7 games, report Injury-Report_2026-11-30_05_45PM.pdf"
+  },
+  {
+   "name": "sensitivity",
+   "ok": true,
+   "ms": 41391
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[28].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "code": "dataDelay",
+   "text": "데이터 지연 — 마지막 갱신 2026-11-30T22:51:26.609Z(완료 경기 2026-11-29까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013",
+   "escalated": true,
+   "streak": 12
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-11-30-A-1751.json.gz",
+  "bytes": 59986,
+  "players": 117
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910061",
+   "game": "WSH@CHA",
+   "team": "CHA",
+   "player": "Boswell, Kylan"
+  },
+  {
+   "gameId": "401910062",
+   "game": "DEN@DET",
+   "team": "DET",
+   "player": "Onyenso, Ugonna"
+  },
+  {
+   "gameId": "401910063",
+   "game": "OKC@BKN",
+   "team": "OKC",
+   "player": "Sorber, Thomas"
+  },
+  {
+   "gameId": "401910064",
+   "game": "LAL@HOU",
+   "team": "HOU",
+   "player": "Copeland, Quadir"
+  },
+  {
+   "gameId": "401910065",
+   "game": "BOS@DAL",
+   "team": "DAL",
+   "player": "Biberovic, Tarik"
+  },
+  {
+   "gameId": "401910066",
+   "game": "SA@MIL",
+   "team": "SA",
+   "player": "Quaintance, Jayden"
+  },
+  {
+   "gameId": "401910067",
+   "game": "NO@SAC",
+   "team": "SAC",
+   "player": "Simmons, Ben"
+  }
+ ],
+ "simSeconds": 10.087,
+ "games": [
+  {
+   "gameId": "401910061",
+   "game": "WSH@CHA",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910062",
+   "game": "DEN@DET",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 2
+  },
+  {
+   "gameId": "401910063",
+   "game": "OKC@BKN",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910064",
+   "game": "LAL@HOU",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910065",
+   "game": "BOS@DAL",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910066",
+   "game": "SA@MIL",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910067",
+   "game": "NO@SAC",
+   "group": "B",
+   "run": "A",
+   "final": false,
+   "parallelDiffs": 1
+  }
+ ],
+ "push": [
+  "[NBA 일일 실행] 12회 연속 경고 — 데이터 지연 — 마지막 갱신 2026-11-30T22:51:26.609Z(완료 경기 2026-11-29까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+ ],
+ "publishedAt": {
+  "utc": "2026-11-30T22:52:12.029Z",
+  "kst": "2026-12-01T07:52:12+09:00"
+ }
+}
