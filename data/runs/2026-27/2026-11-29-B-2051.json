@@ -1,0 +1,131 @@
+{
+ "runId": "2026-11-29-B-2051",
+ "run": "B",
+ "date": "2026-11-29",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-11-30T01:51:26.390Z",
+  "kst": "2026-11-30T10:51:26+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 487,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1213,
+   "detail": "10 games, report Injury-Report_2026-11-29_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [
+  {
+   "id": "401910054",
+   "game": "MIA@CLE",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  },
+  {
+   "id": "401910051",
+   "game": "LAL@MEM",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  },
+  {
+   "id": "401910052",
+   "game": "BOS@SA",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  },
+  {
+   "id": "401910053",
+   "game": "PHX@UTAH",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  }
+ ],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-11-29-B-2051.json.gz",
+  "bytes": 51463,
+  "players": 98
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910060",
+   "game": "MIN@SAC",
+   "team": "SAC",
+   "player": "Simmons, Ben"
+  }
+ ],
+ "simSeconds": 0.885,
+ "games": [
+  {
+   "gameId": "401910055",
+   "game": "ORL@DET",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910056",
+   "game": "ATL@NY",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910057",
+   "game": "DEN@TOR",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910058",
+   "game": "NO@POR",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910059",
+   "game": "LAC@GS",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910060",
+   "game": "MIN@SAC",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 0
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-11-30T01:52:15.944Z",
+  "kst": "2026-11-30T10:52:15+09:00"
+ }
+}
