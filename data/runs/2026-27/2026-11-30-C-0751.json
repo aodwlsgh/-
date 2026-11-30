@@ -1,0 +1,166 @@
+{
+ "runId": "2026-11-30-C-0751",
+ "run": "C",
+ "date": "2026-11-30",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-11-30T12:51:29.278Z",
+  "kst": "2026-11-30T21:51:29+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 469,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "collect schedule",
+   "ok": true,
+   "ms": 22701,
+   "detail": "2026-27 {\"games\":296,\"gameDates\":39,\"gamesPerTeam\":{\"18\":2,\"19\":11,\"20\":10,\"21\":7},\"skipped\":{},\"otherSlugs\":{\"preseason\":14}}"
+  },
+  {
+   "name": "normalize play types",
+   "ok": true,
+   "ms": 10714,
+   "detail": "2026-27 normalize: checked 22 games, aliased 0 play(s) (0 game(s) new in the log), still unknown 1 [401910013]"
+  },
+  {
+   "name": "collect games",
+   "ok": false,
+   "ms": 296,
+   "error": "jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1784,
+   "detail": "7 games, report Injury-Report_2026-11-30_07_30AM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "code": "dataDelay",
+   "text": "데이터 지연 — 마지막 갱신 2026-11-30T12:51:52.455Z(완료 경기 2026-11-29까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "pin30",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-11-30-C-0751.json.gz",
+  "bytes": 51554,
+  "players": 98
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "cReport": {
+  "rule": "pin30",
+  "ok": true,
+  "why": null,
+  "pdf": "Injury-Report_2026-11-30_07_30AM.pdf",
+  "reportTime": "11/30/26 07:30 AM",
+  "pinMiss": null
+ },
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910061",
+   "game": "WSH@CHA",
+   "team": "CHA",
+   "player": "Boswell, Kylan"
+  },
+  {
+   "gameId": "401910063",
+   "game": "OKC@BKN",
+   "team": "OKC",
+   "player": "Sorber, Thomas"
+  },
+  {
+   "gameId": "401910064",
+   "game": "LAL@HOU",
+   "team": "HOU",
+   "player": "Copeland, Quadir"
+  },
+  {
+   "gameId": "401910065",
+   "game": "BOS@DAL",
+   "team": "DAL",
+   "player": "Biberovic, Tarik"
+  }
+ ],
+ "simSeconds": 9.532,
+ "games": [
+  {
+   "gameId": "401910061",
+   "game": "WSH@CHA",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910062",
+   "game": "DEN@DET",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 6
+  },
+  {
+   "gameId": "401910063",
+   "game": "OKC@BKN",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910064",
+   "game": "LAL@HOU",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910065",
+   "game": "BOS@DAL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910066",
+   "game": "SA@MIL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910067",
+   "game": "NO@SAC",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 6
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-11-30T12:52:59.588Z",
+  "kst": "2026-11-30T21:52:59+09:00"
+ }
+}
