@@ -1,0 +1,168 @@
+{
+ "runId": "2026-12-01-C-0751",
+ "run": "C",
+ "date": "2026-12-01",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-01T12:51:04.192Z",
+  "kst": "2026-12-01T21:51:04+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 428,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[28].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "collect schedule",
+   "ok": true,
+   "ms": 23233,
+   "detail": "2026-27 {\"games\":303,\"gameDates\":40,\"gamesPerTeam\":{\"19\":9,\"20\":9,\"21\":9,\"22\":3},\"skipped\":{},\"otherSlugs\":{\"preseason\":14}}"
+  },
+  {
+   "name": "normalize play types",
+   "ok": true,
+   "ms": 9283,
+   "detail": "2026-27 normalize: checked 19 games, aliased 0 play(s) (0 game(s) new in the log), still unknown 1 [401910013]"
+  },
+  {
+   "name": "collect games",
+   "ok": false,
+   "ms": 327,
+   "error": "jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1948,
+   "detail": "8 games, report Injury-Report_2026-12-01_07_30AM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[28].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "code": "dataDelay",
+   "text": "데이터 지연 — 마지막 갱신 2026-12-01T12:51:27.874Z(완료 경기 2026-11-30까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "pin30",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-01-C-0751.json.gz",
+  "bytes": 57759,
+  "players": 112
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "cReport": {
+  "rule": "pin30",
+  "ok": true,
+  "why": null,
+  "pdf": "Injury-Report_2026-12-01_07_30AM.pdf",
+  "reportTime": "12/01/26 07:30 AM",
+  "pinMiss": null
+ },
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910069",
+   "game": "MEM@PHI",
+   "team": "MEM",
+   "player": "Saunders, Richie"
+  },
+  {
+   "gameId": "401910070",
+   "game": "ATL@MIA",
+   "team": "ATL",
+   "player": "Veesaar, Henri"
+  },
+  {
+   "gameId": "401910074",
+   "game": "MIN@POR",
+   "team": "POR",
+   "player": "Yang, Hansen"
+  }
+ ],
+ "simSeconds": 11.126,
+ "games": [
+  {
+   "gameId": "401910068",
+   "game": "IND@CLE",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910069",
+   "game": "MEM@PHI",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910070",
+   "game": "ATL@MIA",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910071",
+   "game": "NY@CHI",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910072",
+   "game": "TOR@HOU",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910073",
+   "game": "LAC@PHX",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910075",
+   "game": "UTAH@GS",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910074",
+   "game": "MIN@POR",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 2
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-01T12:52:36.241Z",
+  "kst": "2026-12-01T21:52:36+09:00"
+ }
+}
