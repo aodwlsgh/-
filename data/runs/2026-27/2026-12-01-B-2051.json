@@ -1,0 +1,126 @@
+{
+ "runId": "2026-12-01-B-2051",
+ "run": "B",
+ "date": "2026-12-01",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-02T01:51:20.007Z",
+  "kst": "2026-12-02T10:51:20+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 525,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1276,
+   "detail": "8 games, report Injury-Report_2026-12-01_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-01-B-2051.json.gz",
+  "bytes": 52546,
+  "players": 102
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910074",
+   "game": "MIN@POR",
+   "team": "POR",
+   "player": "Yang, Hansen"
+  }
+ ],
+ "simSeconds": 4.143,
+ "games": [
+  {
+   "gameId": "401910068",
+   "game": "IND@CLE",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910069",
+   "game": "MEM@PHI",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910070",
+   "game": "ATL@MIA",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910071",
+   "game": "NY@CHI",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910072",
+   "game": "TOR@HOU",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910073",
+   "game": "LAC@PHX",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910075",
+   "game": "UTAH@GS",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910074",
+   "game": "MIN@POR",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 2
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-02T01:52:12.657Z",
+  "kst": "2026-12-02T10:52:12+09:00"
+ }
+}
