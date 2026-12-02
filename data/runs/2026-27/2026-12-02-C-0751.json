@@ -1,0 +1,216 @@
+{
+ "runId": "2026-12-02-C-0751",
+ "run": "C",
+ "date": "2026-12-02",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-02T12:51:20.634Z",
+  "kst": "2026-12-02T21:51:20+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 510,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "collect schedule",
+   "ok": true,
+   "ms": 23712,
+   "detail": "2026-27 {\"games\":311,\"gameDates\":41,\"gamesPerTeam\":{\"19\":3,\"20\":10,\"21\":9,\"22\":8},\"skipped\":{},\"otherSlugs\":{\"preseason\":14}}"
+  },
+  {
+   "name": "normalize play types",
+   "ok": true,
+   "ms": 9686,
+   "detail": "2026-27 normalize: checked 20 games, aliased 0 play(s) (0 game(s) new in the log), still unknown 1 [401910013]"
+  },
+  {
+   "name": "collect games",
+   "ok": false,
+   "ms": 299,
+   "error": "jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1878,
+   "detail": "11 games, report Injury-Report_2026-12-02_07_30AM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[0].status: unexpected value \"Suspension\""
+  },
+  {
+   "code": "dataDelay",
+   "text": "데이터 지연 — 마지막 갱신 2026-12-02T12:51:44.874Z(완료 경기 2026-12-01까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "pin30",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-02-C-0751.json.gz",
+  "bytes": 51568,
+  "players": 100
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "cReport": {
+  "rule": "pin30",
+  "ok": true,
+  "why": null,
+  "pdf": "Injury-Report_2026-12-02_07_30AM.pdf",
+  "reportTime": "12/02/26 07:30 AM",
+  "pinMiss": null
+ },
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401910076",
+   "game": "MEM@DET",
+   "team": "DET",
+   "player": "Onyenso, Ugonna"
+  },
+  {
+   "gameId": "401910078",
+   "game": "CHA@BOS",
+   "team": "CHA",
+   "player": "Boswell, Kylan"
+  },
+  {
+   "gameId": "401910079",
+   "game": "ORL@DAL",
+   "team": "DAL",
+   "player": "Biberovic, Tarik"
+  },
+  {
+   "gameId": "401910079",
+   "game": "ORL@DAL",
+   "team": "ORL",
+   "player": "Nelson, Izaiyah"
+  },
+  {
+   "gameId": "401910082",
+   "game": "BKN@OKC",
+   "team": "OKC",
+   "player": "Sorber, Thomas"
+  },
+  {
+   "gameId": "401910088",
+   "game": "TOR@SA",
+   "team": "SA",
+   "player": "Quaintance, Jayden"
+  },
+  {
+   "gameId": "401910083",
+   "game": "SAC@PHX",
+   "team": "SAC",
+   "player": "Simmons, Ben"
+  }
+ ],
+ "simSeconds": 15.909,
+ "games": [
+  {
+   "gameId": "401910076",
+   "game": "MEM@DET",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 6
+  },
+  {
+   "gameId": "401910077",
+   "game": "DEN@PHI",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 3
+  },
+  {
+   "gameId": "401910078",
+   "game": "CHA@BOS",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910079",
+   "game": "ORL@DAL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910080",
+   "game": "NY@MIL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 3
+  },
+  {
+   "gameId": "401910081",
+   "game": "LAL@NO",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910082",
+   "game": "BKN@OKC",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401910085",
+   "game": "IND@ATL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 7
+  },
+  {
+   "gameId": "401910088",
+   "game": "TOR@SA",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 2
+  },
+  {
+   "gameId": "401910083",
+   "game": "SAC@PHX",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401910084",
+   "game": "MIN@LAC",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 7
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-02T12:52:52.440Z",
+  "kst": "2026-12-02T21:52:52+09:00"
+ }
+}
