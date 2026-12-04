@@ -1,39 +1,38 @@
 {
  "season": "2026-27",
- "scannedThrough": "2026-12-02",
- "generatedAt": "2026-12-03T22:51:37.818Z",
- "games": 322,
- "gameDates": 42,
+ "scannedThrough": "2026-12-03",
+ "generatedAt": "2026-12-04T12:51:33.676Z",
+ "games": 325,
+ "gameDates": 43,
  "gamesPerTeam": {
   "20": [
    "ORL",
-   "MIA",
    "CHA",
-   "CHI",
    "DEN"
   ],
   "21": [
    "DET",
    "ATL",
-   "WSH",
+   "MIA",
    "BKN",
    "TOR",
+   "CHI",
    "DAL",
    "GS",
-   "POR",
    "PHX",
    "LAC",
-   "SAC",
-   "CLE"
+   "SAC"
   ],
   "22": [
    "BOS",
    "NY",
    "OKC",
-   "UTAH",
+   "WSH",
    "IND",
    "HOU",
-   "LAL"
+   "LAL",
+   "POR",
+   "CLE"
   ],
   "23": [
    "PHI",
@@ -41,6 +40,7 @@
    "MIL",
    "MIN",
    "MEM",
+   "UTAH",
    "NO"
   ]
  },
@@ -3587,6 +3587,39 @@
    "status": "STATUS_FINAL",
    "home": "LAC",
    "away": "MIN",
+   "slug": "regular-season",
+   "year": 2027,
+   "ctype": "STD"
+  },
+  {
+   "id": "401910086",
+   "usDate": "20261203",
+   "start": "2026-12-04T00:30Z",
+   "status": "STATUS_FINAL",
+   "home": "MIA",
+   "away": "WSH",
+   "slug": "regular-season",
+   "year": 2027,
+   "ctype": "STD"
+  },
+  {
+   "id": "401910087",
+   "usDate": "20261203",
+   "start": "2026-12-04T01:00Z",
+   "status": "STATUS_FINAL",
+   "home": "CHI",
+   "away": "CLE",
+   "slug": "regular-season",
+   "year": 2027,
+   "ctype": "STD"
+  },
+  {
+   "id": "401910089",
+   "usDate": "20261203",
+   "start": "2026-12-04T03:00Z",
+   "status": "STATUS_FINAL",
+   "home": "POR",
+   "away": "UTAH",
    "slug": "regular-season",
    "year": 2027,
    "ctype": "STD"
