@@ -1,0 +1,84 @@
+{
+ "runId": "2026-12-04-B-2050",
+ "run": "B",
+ "date": "2026-12-04",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-05T01:50:53.918Z",
+  "kst": "2026-12-05T10:50:53+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 523,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[1].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1194,
+   "detail": "2 games, report Injury-Report_2026-12-04_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[1].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-04-B-2050.json.gz",
+  "bytes": 53275,
+  "players": 100
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401909451",
+   "game": "SA@DAL",
+   "team": "DAL",
+   "player": "Biberovic, Tarik"
+  },
+  {
+   "gameId": "401909451",
+   "game": "SA@DAL",
+   "team": "SA",
+   "player": "Quaintance, Jayden"
+  }
+ ],
+ "simSeconds": 0.867,
+ "games": [
+  {
+   "gameId": "401909450",
+   "game": "PHI@ATL",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401909451",
+   "game": "SA@DAL",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 0
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-05T01:51:30.314Z",
+  "kst": "2026-12-05T10:51:30+09:00"
+ }
+}
