@@ -147,5 +147,17 @@
    "final": true,
    "parallelDiffs": 0
   }
+ ],
+ "git": [
+  {
+   "ok": true,
+   "commit": "6b3104e",
+   "pushed": true,
+   "note": "원래 결과 JSON을 셸에서 잘라 넘겨 첫 mark git이 파싱 실패. 확인된 사실만 기록(origin/main = 6b3104e). 시도 횟수 미기록",
+   "at": {
+    "utc": "2026-12-06T12:52:19.326Z",
+    "kst": "2026-12-06T21:52:19+09:00"
+   }
+  }
  ]
 }
