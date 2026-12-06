@@ -1,0 +1,84 @@
+{
+ "runId": "2026-12-05-B-2050",
+ "run": "B",
+ "date": "2026-12-05",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-06T01:50:48.780Z",
+  "kst": "2026-12-06T10:50:48+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 535,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1188,
+   "detail": "2 games, report Injury-Report_2026-12-05_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-05-B-2050.json.gz",
+  "bytes": 48501,
+  "players": 91
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401909453",
+   "game": "MEM@POR",
+   "team": "POR",
+   "player": "Yang, Hansen"
+  },
+  {
+   "gameId": "401909453",
+   "game": "MEM@POR",
+   "team": "MEM",
+   "player": "Saunders, Richie"
+  }
+ ],
+ "simSeconds": 1.716,
+ "games": [
+  {
+   "gameId": "401909452",
+   "game": "BOS@DET",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401909453",
+   "game": "MEM@POR",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 1
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-06T01:51:39.146Z",
+  "kst": "2026-12-06T10:51:39+09:00"
+ }
+}
