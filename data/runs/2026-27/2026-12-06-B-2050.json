@@ -1,0 +1,113 @@
+{
+ "runId": "2026-12-06-B-2050",
+ "run": "B",
+ "date": "2026-12-06",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-07T01:50:47.112Z",
+  "kst": "2026-12-07T10:50:47+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 619,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1286,
+   "detail": "7 games, report Injury-Report_2026-12-06_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [
+  {
+   "id": "401937096",
+   "game": "PHX@HOU",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  },
+  {
+   "id": "401937097",
+   "game": "MIL@UTAH",
+   "reason": "starts before 17:50 ET (no run covers it)"
+  }
+ ],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-06-B-2050.json.gz",
+  "bytes": 49325,
+  "players": 92
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401937102",
+   "game": "SAC@DEN",
+   "team": "SAC",
+   "player": "Simmons, Ben"
+  }
+ ],
+ "simSeconds": 0.869,
+ "games": [
+  {
+   "gameId": "401937098",
+   "game": "ORL@CLE",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937099",
+   "game": "WSH@NY",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401937100",
+   "game": "LAC@MIN",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937101",
+   "game": "LAL@OKC",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937102",
+   "game": "SAC@DEN",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 0
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-07T01:51:25.953Z",
+  "kst": "2026-12-07T10:51:25+09:00"
+ }
+}
