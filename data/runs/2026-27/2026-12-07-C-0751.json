@@ -116,5 +116,18 @@
    "final": true,
    "parallelDiffs": 1
   }
+ ],
+ "git": [
+  {
+   "ok": true,
+   "committed": true,
+   "pushed": true,
+   "attempts": 1,
+   "commit": "c2ccf5ab17398c765fba78eb6cad5af59f11e5e6",
+   "at": {
+    "utc": "2026-12-07T12:52:43.416Z",
+    "kst": "2026-12-07T21:52:43+09:00"
+   }
+  }
  ]
 }
