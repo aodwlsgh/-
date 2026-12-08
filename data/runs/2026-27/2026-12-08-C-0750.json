@@ -1,0 +1,120 @@
+{
+ "runId": "2026-12-08-C-0750",
+ "run": "C",
+ "date": "2026-12-08",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-08T12:50:38.760Z",
+  "kst": "2026-12-08T21:50:38+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 485,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[26].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "collect schedule",
+   "ok": true,
+   "ms": 26697,
+   "detail": "2026-27 {\"games\":340,\"gameDates\":47,\"gamesPerTeam\":{\"21\":3,\"22\":11,\"23\":9,\"24\":7},\"skipped\":{},\"otherSlugs\":{\"preseason\":14}}"
+  },
+  {
+   "name": "normalize play types",
+   "ok": true,
+   "ms": 7750,
+   "detail": "2026-27 normalize: checked 16 games, aliased 0 play(s) (0 game(s) new in the log), still unknown 1 [401910013]"
+  },
+  {
+   "name": "collect games",
+   "ok": false,
+   "ms": 236,
+   "error": "jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1947,
+   "detail": "2 games, report Injury-Report_2026-12-08_07_30AM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[26].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "code": "dataDelay",
+   "text": "데이터 지연 — 마지막 갱신 2026-12-08T12:51:05.953Z(완료 경기 2026-12-07까지). jobs/build-data.js games 2026-27 exit 3: (Use `node --trace-warnings ...` to show where the warning was created) / 2026-27: 1 unknown play type(s); classify in engine/schema/espn-play-types.js and rerun /   \"19\" \"Official Timeout\"  games 1 e.g. 401910013"
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "pin30",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-08-C-0750.json.gz",
+  "bytes": 49082,
+  "players": 93
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "cReport": {
+  "rule": "pin30",
+  "ok": true,
+  "why": null,
+  "pdf": "Injury-Report_2026-12-08_07_30AM.pdf",
+  "reportTime": "12/08/26 07:30 AM",
+  "pinMiss": null
+ },
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401937079",
+   "game": "BOS@ATL",
+   "team": "ATL",
+   "player": "Veesaar, Henri"
+  },
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "team": "MEM",
+   "player": "Saunders, Richie"
+  },
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "team": "SA",
+   "player": "Quaintance, Jayden"
+  }
+ ],
+ "simSeconds": 2.516,
+ "games": [
+  {
+   "gameId": "401937079",
+   "game": "BOS@ATL",
+   "group": "A",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "group": "B",
+   "run": "C",
+   "final": true,
+   "parallelDiffs": 2
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-08T12:51:53.680Z",
+  "kst": "2026-12-08T21:51:53+09:00"
+ }
+}
