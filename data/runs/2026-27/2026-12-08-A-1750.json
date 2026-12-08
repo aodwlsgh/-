@@ -118,5 +118,17 @@
  "publishedAt": {
   "utc": "2026-12-08T22:51:45.205Z",
   "kst": "2026-12-09T07:51:45+09:00"
- }
+ },
+ "git": [
+  {
+   "ok": true,
+   "commit": "d3a9525",
+   "pushed": true,
+   "note": "result JSON lost by a tail -1 pipe in the session; facts confirmed from git log (HEAD = origin/main = d3a9525)",
+   "at": {
+    "utc": "2026-12-08T22:52:32.781Z",
+    "kst": "2026-12-09T07:52:32+09:00"
+   }
+  }
+ ]
 }
