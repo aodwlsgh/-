@@ -1,0 +1,88 @@
+{
+ "runId": "2026-12-07-B-2050",
+ "run": "B",
+ "date": "2026-12-07",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-08T01:50:35.336Z",
+  "kst": "2026-12-08T10:50:35+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 506,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[26].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1209,
+   "detail": "4 games, report Injury-Report_2026-12-07_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[26].injuries[2].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-07-B-2050.json.gz",
+  "bytes": 48505,
+  "players": 92
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [],
+ "simSeconds": 0,
+ "note": "대상 없음 — 21:00 ET 이후 시작 경기가 없음",
+ "games": [
+  {
+   "gameId": "401937103",
+   "game": "MIA@IND",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937104",
+   "game": "CHA@TOR",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  },
+  {
+   "gameId": "401937105",
+   "game": "BKN@CHI",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937106",
+   "game": "GS@NO",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 1
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-08T01:51:10.067Z",
+  "kst": "2026-12-08T10:51:10+09:00"
+ }
+}
