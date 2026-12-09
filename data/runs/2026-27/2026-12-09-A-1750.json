@@ -82,5 +82,18 @@
  "publishedAt": {
   "utc": "2026-12-09T22:52:03.220Z",
   "kst": "2026-12-10T07:52:03+09:00"
- }
+ },
+ "git": [
+  {
+   "ok": true,
+   "committed": true,
+   "pushed": true,
+   "attempts": 1,
+   "commit": "d15d3dc28bc82621e9edfc65f42521887a7fb9f9",
+   "at": {
+    "utc": "2026-12-09T22:52:39.703Z",
+    "kst": "2026-12-10T07:52:39+09:00"
+   }
+  }
+ ]
 }
