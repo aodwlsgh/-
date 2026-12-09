@@ -1,9 +1,9 @@
 {
  "season": "2026-27",
- "scannedThrough": "2026-12-07",
- "generatedAt": "2026-12-08T22:51:14.076Z",
- "games": 340,
- "gameDates": 47,
+ "scannedThrough": "2026-12-08",
+ "generatedAt": "2026-12-09T12:51:10.545Z",
+ "games": 342,
+ "gameDates": 48,
  "gamesPerTeam": {
   "21": [
    "ORL",
@@ -12,7 +12,6 @@
   ],
   "22": [
    "DET",
-   "ATL",
    "MIA",
    "BKN",
    "TOR",
@@ -24,9 +23,9 @@
    "SAC"
   ],
   "23": [
-   "BOS",
    "NY",
    "OKC",
+   "ATL",
    "WSH",
    "IND",
    "HOU",
@@ -35,13 +34,16 @@
    "CLE"
   ],
   "24": [
+   "BOS",
    "PHI",
-   "SA",
    "MIL",
    "MIN",
-   "MEM",
    "UTAH",
    "NO"
+  ],
+  "25": [
+   "SA",
+   "MEM"
   ]
  },
  "skippedRegularSeasonLabel": [],
@@ -3785,6 +3787,28 @@
    "status": "STATUS_FINAL",
    "home": "NO",
    "away": "GS",
+   "slug": "regular-season",
+   "year": 2027,
+   "ctype": "STD"
+  },
+  {
+   "id": "401937079",
+   "usDate": "20261208",
+   "start": "2026-12-09T00:00Z",
+   "status": "STATUS_FINAL",
+   "home": "ATL",
+   "away": "BOS",
+   "slug": "regular-season",
+   "year": 2027,
+   "ctype": "STD"
+  },
+  {
+   "id": "401937080",
+   "usDate": "20261208",
+   "start": "2026-12-09T02:30Z",
+   "status": "STATUS_FINAL",
+   "home": "MEM",
+   "away": "SA",
    "slug": "regular-season",
    "year": 2027,
    "ctype": "STD"
