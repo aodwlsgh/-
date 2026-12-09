@@ -1,0 +1,84 @@
+{
+ "runId": "2026-12-08-B-2050",
+ "run": "B",
+ "date": "2026-12-08",
+ "season": "2026-27",
+ "startedAt": {
+  "utc": "2026-12-09T01:50:31.423Z",
+  "kst": "2026-12-09T10:50:31+09:00"
+ },
+ "steps": [
+  {
+   "name": "schema check",
+   "ok": false,
+   "ms": 489,
+   "error": "scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  },
+  {
+   "name": "inputs",
+   "ok": true,
+   "ms": 1127,
+   "detail": "2 games, report Injury-Report_2026-12-08_08_45PM.pdf"
+  }
+ ],
+ "alerts": [
+  {
+   "code": "schema",
+   "text": "ESPN 형식 점검 실패 — scripts/check-schema-live.mjs exit 1: FAIL injuries / ESPN injuries schema mismatch (1): /   injuries[27].injuries[2].status: unexpected value \"Suspension\""
+  }
+ ],
+ "skipped": [],
+ "offline": false,
+ "reportRule": "latest",
+ "espnFeed": {
+  "path": "data/injury-pdf/2026-27/espn-feed/2026-12-08-B-2050.json.gz",
+  "bytes": 50875,
+  "players": 96
+ },
+ "espnStatusMap": [
+  {
+   "team": "Washington Wizards",
+   "player": "Felix Okpara",
+   "from": "Suspension",
+   "to": "Out",
+   "why": "ESPN fantasyStatus OUT"
+  }
+ ],
+ "pdfOutNoRecord": [
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "team": "MEM",
+   "player": "Saunders, Richie"
+  },
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "team": "SA",
+   "player": "Quaintance, Jayden"
+  }
+ ],
+ "simSeconds": 1.756,
+ "games": [
+  {
+   "gameId": "401937079",
+   "game": "BOS@ATL",
+   "group": "A",
+   "run": "A",
+   "final": true,
+   "parallelDiffs": 0
+  },
+  {
+   "gameId": "401937080",
+   "game": "SA@MEM",
+   "group": "B",
+   "run": "B",
+   "final": true,
+   "parallelDiffs": 1
+  }
+ ],
+ "publishedAt": {
+  "utc": "2026-12-09T01:51:00.459Z",
+  "kst": "2026-12-09T10:51:00+09:00"
+ }
+}
