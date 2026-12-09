@@ -76,5 +76,18 @@
  },
  "pdfOutNoRecord": [],
  "simSeconds": 0,
- "games": []
+ "games": [],
+ "git": [
+  {
+   "ok": true,
+   "committed": true,
+   "pushed": true,
+   "attempts": 1,
+   "commit": "09bd66b5a8773e785003ae753785612d6e076df5",
+   "at": {
+    "utc": "2026-12-09T12:51:48.922Z",
+    "kst": "2026-12-09T21:51:48+09:00"
+   }
+  }
+ ]
 }
